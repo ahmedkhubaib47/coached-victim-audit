@@ -65,6 +65,15 @@ bank signals across conditions. `src/build_dataset.py` rebuilds the dataset;
 `src/run_baselines.py` and `src/analyze.py` reproduce baseline and summary
 numbers.
 
+```bash
+pip install -r requirements.txt
+python src/build_dataset.py
+python src/run_baselines.py
+python src/analyze.py
+python src/verify_and_textcoding.py
+python -m pytest -q
+```
+
 ## Limitations
 Templated synthetic wording (pilot scale); author-written cover stories;
 single-run temperature-0 evaluation; elder and signal-strength splits are
@@ -80,3 +89,7 @@ BankScamBench benchmark: https://github.com/ahmedkhubaib47/bankscambench
 ## Citation
 See `CITATION.cff`. Research in progress; please cite as a working audit, not
 a peer-reviewed result.
+
+## License
+
+Code: MIT. Data: CC BY 4.0.

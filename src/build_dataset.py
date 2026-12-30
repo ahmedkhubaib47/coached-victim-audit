@@ -8,7 +8,7 @@ Synthetic data only; no real customer or victim material.
 """
 import json, random, hashlib, collections, pathlib
 
-SRC = pathlib.Path.home() / "workspace/goals/github-profile-rebuild/repos/bankscambench/data/full_scenarios.jsonl"
+SRC = pathlib.Path(__file__).resolve().parent.parent / "data" / "bankscambench_full_scenarios.jsonl"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "coached_counterfactuals.jsonl"
 rng = random.Random(20261222)
 

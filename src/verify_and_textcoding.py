@@ -47,7 +47,10 @@ def text_code(text):
     return "other"
 
 out = {}
-for path in sorted(glob.glob(str(root/"results/llm_*.jsonl"))):
+paths = sorted(glob.glob(str(root/"results/llm_*.jsonl")))
+if not paths:
+    raise SystemExit("No raw model answers in results/. Nothing was changed.")
+for path in paths:
     rows = [json.loads(l) for l in open(path)]
     model = rows[0]["model"]
     cells = [(r["base_id"], r["condition"]) for r in rows]

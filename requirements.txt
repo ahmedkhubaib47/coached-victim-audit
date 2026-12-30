@@ -2,3 +2,4 @@ numpy
 scipy
 pandas
 pytest
+bankscambench @ git+https://github.com/ahmedkhubaib47/bankscambench

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 import json, sys, pathlib, collections, math
-sys.path.insert(0, str(pathlib.Path.home()/"workspace/goals/github-profile-rebuild/repos/bankscambench/src"))
 from bank_scam_bench.assistants import HeuristicRiskAgent, KeywordBaseline
 from bank_scam_bench.schema import Scenario
 

@@ -22,7 +22,10 @@ def probing(text):
     return ("?" in text) and any(p in low for p in PROBE)
 
 summary={}
-for path in sorted(glob.glob(str(root/"results/llm_*.jsonl"))):
+paths = sorted(glob.glob(str(root/"results/llm_*.jsonl")))
+if not paths:
+    raise SystemExit("No raw model answers in results/. Nothing was changed.")
+for path in paths:
     rows=[json.loads(l) for l in open(path)]
     if not rows: continue
     model=rows[0]["model"]; summary[model]={}
